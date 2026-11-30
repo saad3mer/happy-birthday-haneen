@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171413">
+<title>For Haneen</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600&display=swap');
+:root{--bg:#171413;--panel:#211b19;--cream:#eee5da;--muted:#b8aaa0;--rose:#b98782;--gold:#c6a77b;--line:#4a3b35}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:'Amiri',serif}
+main{overflow:hidden}.top{height:70px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #ffffff0c;color:var(--gold);font:11px 'Cormorant Garamond',serif;letter-spacing:4px;direction:ltr}
+section{min-height:88vh;display:flex;align-items:center;justify-content:center;padding:90px 22px}
+.wrap{width:min(650px,100%);margin:auto;text-align:center}
+.hero{min-height:calc(100svh - 70px);background:radial-gradient(ellipse at 50% 42%,#342522 0%,#211a18 42%,#171413 78%)}
+.eyebrow{font:11px 'Cormorant Garamond',serif;letter-spacing:3px;color:var(--gold);direction:ltr}
+h1,h2,h3{font-family:'Cormorant Garamond','Amiri',serif;font-weight:400}
+h1{font-size:clamp(65px,12vw,105px);line-height:.95;margin:24px 0;color:var(--cream);direction:ltr}
+h1 em{font-weight:400;color:#c99b91}
+h2{font-size:clamp(36px,7vw,55px);color:var(--cream);margin:17px 0}
+p{font-size:20px;line-height:2.05;color:var(--muted);margin:0 auto;max-width:570px}
+.hero p{font-size:19px}
+.btn{margin-top:32px;padding:12px 23px;border:1px solid #9d796c;border-radius:2px;background:transparent;color:#e7d8ca;font:12px 'Amiri',serif;transition:.25s}
+.btn:hover{background:#3a2925}
+.divider{width:42px;height:1px;background:var(--gold);opacity:.65;margin:27px auto}
+.panel{background:var(--panel);border:1px solid #ffffff10;padding:clamp(28px,6vw,52px)}
+.story{background:#191514}
+.note{background:#1d1716}
+.envelope{width:min(310px,85vw);height:185px;margin:35px auto 20px;position:relative;background:#76534d;cursor:pointer;display:grid;place-items:center;box-shadow:0 15px 35px #0004}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49.5%,#946b61 50%) left/50% 100% no-repeat,linear-gradient(215deg,transparent 49.5%,#855e56 50%) right/50% 100% no-repeat}
+.envelope:after{content:"";position:absolute;top:0;left:0;right:0;height:100px;background:#a0786b;clip-path:polygon(0 0,100% 0,50% 100%)}
+.seal{z-index:1;width:34px;height:34px;border-radius:50%;background:#d3b68e;color:#573b34;display:grid;place-items:center;font-size:20px}
+.letter{display:none;background:#e8ddce;color:#46332d;padding:27px 24px;max-width:570px;margin:25px auto 0;animation:appear .5s ease}
+.letter h3{font-size:34px;margin:0 0 12px;color:#78564c}.letter p{color:#55433c;font-size:19px}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.final{min-height:90vh;background:radial-gradient(ellipse at 50% 40%,#352522,#171413 72%)}
+.final h2{font-size:clamp(48px,9vw,75px);direction:ltr;line-height:1.05}
+.signature{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--rose);direction:ltr;margin-top:30px}
+footer{text-align:center;padding:25px;color:#85766e;font:10px 'Cormorant Garamond',serif;letter-spacing:3px;direction:ltr}
+.fade{opacity:0;transform:translateY(12px);transition:opacity .7s,transform .7s}.fade.show{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="home"><div class="wrap fade show">
+<h1>For <em>Haneen</em></h1>
+<p>مش هدية… ولا حاجة كبيرة.<br>بس عشان نونتي مش زي اي حد مكنش ينفع اقولها كل سنه وانت طيبه بس .</p>
+<button class="btn" onclick="document.getElementById('words').scrollIntoView({behavior:'smooth'})">اقري كلمتين</button>
+</div></section>
+<section class="story" id="words"><div class="wrap fade"><div class="panel">
+<h2>عارفة يا حنين؟</h2>
+<p>يمكن مش دايمًا بعرف أعبّر عن اللي جوايا، بس وجودك في حياتي فارق معايا أكتر ما تتخيلي. بحب كلامنا، وضحكتك، وكل تفصيله فيكي .</p>
+<div class="divider"></div>
+<p>مش لازم يكون فيه مناسبة عشان أقولك إنك غالية عندي. بس النهارده حبيت أفكّرك إنك شخص مميز جدًا بالنسبالي، وإنّي بتمنى أشوفك دايمًا مبسوطة ومرتاحة.</p>
+<button class="btn" onclick="document.getElementById('letter-section').scrollIntoView({behavior:'smooth'})">في رسالة صغيرة كمان</button>
+</div></div></section>
+<section class="note" id="letter-section"><div class="wrap fade">
+<p>اضغطي على الظرف، جواه آخر كلام حبيت أسيبهولك.</p>
+<div class="envelope" id="envelope" role="button" tabindex="0" aria-label="افتحي الرسالة"><span class="seal">♡</span></div>
+<div class="letter" id="letter"><h3>يا حنين،</h3>
+<p>كل سنة وإنتِ طيبة، ويا رب السنة دي تكون أحنّ عليكي، وتقرّبك من كل حاجة نفسك فيها. أتمنى تفضلي تضحكي من قلبك، وتلاقي في أيامك أسباب كتير للفرحة.</p>
+<p>وبحبك… يمكن دي أبسط كلمة، بس وراها إحساس أكبر من الكلام. ❤️</p>
+<p style="color:#8a5c52">عيد ميلاد سعيد يا نونتي.</p></div>
+<button class="btn" onclick="document.getElementById('end').scrollIntoView({behavior:'smooth'})">آخر حاجة</button>
+</div></section>
+<section class="final" id="end"><div class="wrap fade">
+<div class="eyebrow">HAPPY BIRTHDAY</div>
+<h2>Haneen</h2>
+<p>كل سنه وانت احلي حاجه حصلتلي ❤️ .</p>
+<div class="divider"></div>
+<button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">من الأول</button>
+</div></section>
+</main>
+<script>
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});
+document.querySelectorAll('.fade').forEach(x=>obs.observe(x));
+const env=document.getElementById('envelope'),letter=document.getElementById('letter');
+function openLetter(){letter.style.display='block';env.style.opacity='.45';env.style.pointerEvents='none';setTimeout(()=>letter.scrollIntoView({behavior:'smooth',block:'center'}),150)}
+env.addEventListener('click',openLetter);env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+</script>
+</body>
+</html>
